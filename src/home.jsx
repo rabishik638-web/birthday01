@@ -118,17 +118,17 @@ function Home() {
 >
   {[
     {
-      src: "src/assets/IMG_20260705_102546.png", 
+      src: "/assets/IMG_20260705_102546.png", 
       caption: "",
       text: ""
     },
     {
-      src: " src/assets/IMG_20260705_102515.png",
+      src: "/assets/IMG_20260705_102515.png",
       caption: "",
       text: ""
     },
     {
-      src: "src/assets/IMG_20260705_014749.png",
+      src: "/assets/IMG_20260705_014749.png",
       caption: "",
       text: ""
     }
@@ -235,13 +235,13 @@ function Home() {
   {[
     
     {
-      img: "src/assets/4590b3dc4ff26d8a5141096f3d83665c.jpg",
+      img: "/assets/4590b3dc4ff26d8a5141096f3d83665c.jpg",
       name: "",
       price: "",
       link: "/more"
     },
     {
-      img: "src/assets/8229b80ffc1d5802b049db5e624eaf6c.jpg",
+      img: "/assets/8229b80ffc1d5802b049db5e624eaf6c.jpg",
       name: "",
       price: "",
       link: "/more"
@@ -291,7 +291,7 @@ function Home() {
                 </Col>
                 <Col xs={6}   md={6}>
                   <img
-                    src="src/assets/ChatGPT Image Jul 5, 2026, 02_09_35 AM.png"
+                    src="/assets/ChatGPT Image Jul 5, 2026, 02_09_35 AM.png"
                     alt="Offer"
                     className="img-fluid h-100 w-100"
                     style={{ objectFit: 'cover' }}
@@ -319,7 +319,7 @@ function Home() {
         {/* Left Image */}
         <Col xs={2}>
           <img
-            src="src/assets/IMG_20260705_014813 (1).png"
+            src="/assets/IMG_20260705_014813 (1).png"
             alt="Birthday"
             className="birthday-img"
           />
@@ -347,7 +347,7 @@ function Home() {
         <Col xs={2}>
           <img
      
-        src="src/assets/IMG_20260705_014749.png"
+        src="/assets/IMG_20260705_014749.png"
             alt="Birthday"
             className="birthday-img"
           />
@@ -375,17 +375,17 @@ function Home() {
          
           {[
             {
-      img: "src/assets/ChatGPT Image Jul 5, 2026, 10_10_12 AM.png",
+      img: "/assets/ChatGPT Image Jul 5, 2026, 10_10_12 AM.png",
       title: "",
       link: ""
     },
     {
-      img: "src/assets/ChatGPT Image Jul 5, 2026, 10_07_34 AM.png",
+      img: "/assets/ChatGPT Image Jul 5, 2026, 10_07_34 AM.png",
       title: "",
       link: ""
     },
     {
-      img: "src/assets/ChatGPT Image Jul 5, 2026, 10_14_20 AM.png",
+      img: "/assets/ChatGPT Image Jul 5, 2026, 10_14_20 AM.png",
       title: "",
       link: ""
     },
@@ -422,13 +422,15 @@ function Home() {
           }}
         >
           <div>
-        
+        <h6 className="fw-bold mb-3" style={{ color: "#ff6b6b" }}>
+        Allah is my strength and my peace
+          </h6>
          
           </div>
         </Col>
         <Col xs={6} md={6}>
           <img
-            src="src/assets/Jul 5, 2026, 09_31_44 AM.png"
+            src="/assets/Jul 5, 2026, 09_31_44 AM.png"
             alt="Offer"
             className="img-fluid h-100 w-100"
             style={{ objectFit: "cover" }}
@@ -444,13 +446,13 @@ function Home() {
     <Row className="g-3">
       {[
         {
-          img: "src/assets/ChatGPT Image Jul 5, 2026, 09_09_42 AM.png ",
+          img: "/assets/ChatGPT Image Jul 5, 2026, 09_09_42 AM.png ",
           name: "",
           price: "",
           link: "",
         },
         {
-          img: "src/assets/ChatGPT Image Jul 5, 2026, 09_12_44 AM.png",
+          img: "/assets/ChatGPT Image Jul 5, 2026, 09_12_44 AM.png",
           name: "",
           price: "",
           link: "",
@@ -524,17 +526,17 @@ function Home() {
          
           {[
             {
-      img: "src/assets/ChatGPT Image Jul 5, 2026, 09_22_08 AM.png",
+      img: "/assets/ChatGPT Image Jul 5, 2026, 09_22_08 AM.png",
       title: "",
       link: ""
     },
     {
-      img: "src/assets/ChatGPT Image Jul 5, 2026, 09_26_22 AM.png",
+      img: "/assets/ChatGPT Image Jul 5, 2026, 09_26_22 AM.png",
       title: "",
       link: ""
     },
     {
-      img: "src/assets/ChatGPT Image Jul 5, 2026, 09_37_09 AM.png",
+      img: "/assets/ChatGPT Image Jul 5, 2026, 09_37_09 AM.png",
       title: "",
       link: ""
     },

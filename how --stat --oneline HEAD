@@ -1,0 +1,38 @@
+[33mcommit a3aecc65f8c019c24b931c4d5ef48a0755c0a757[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: rabishik638-web <rabishik3@gmail.com>
+Date:   Sun Jul 5 11:06:13 2026 +0530
+
+    Add React project files
+
+ .gitignore                                         |   24 [32m+[m
+ .oxlintrc.json                                     |    8 [32m+[m
+ index.html                                         |   13 [32m+[m
+ package-lock.json                                  | 1842 [32m++++++++++++++++++++[m
+ package.json                                       |   27 [32m+[m
+ public/favicon.svg                                 |    1 [32m+[m
+ public/icons.svg                                   |   24 [32m+[m
+ src/App.css                                        |  184 [32m++[m
+ src/App.jsx                                        |   15 [32m+[m
+ src/Home.css                                       |  120 [32m++[m
+ src/assets/4590b3dc4ff26d8a5141096f3d83665c.jpg    |  Bin [31m0[m -> [32m120347[m bytes
+ src/assets/8229b80ffc1d5802b049db5e624eaf6c.jpg    |  Bin [31m0[m -> [32m61066[m bytes
+ .../ChatGPT Image Jul 5, 2026, 02_07_14 AM.png     |  Bin [31m0[m -> [32m2031639[m bytes
+ .../ChatGPT Image Jul 5, 2026, 02_09_35 AM.png     |  Bin [31m0[m -> [32m2031130[m bytes
+ .../ChatGPT Image Jul 5, 2026, 09_09_42 AM.png     |  Bin [31m0[m -> [32m2099845[m bytes
+ .../ChatGPT Image Jul 5, 2026, 09_12_44 AM.png     |  Bin [31m0[m -> [32m2096557[m bytes
+ .../ChatGPT Image Jul 5, 2026, 09_22_08 AM.png     |  Bin [31m0[m -> [32m2260159[m bytes
+ .../ChatGPT Image Jul 5, 2026, 09_26_22 AM.png     |  Bin [31m0[m -> [32m2324709[m bytes
+ .../ChatGPT Image Jul 5, 2026, 09_37_09 AM.png     |  Bin [31m0[m -> [32m2291421[m bytes
+ .../ChatGPT Image Jul 5, 2026, 10_07_34 AM.png     |  Bin [31m0[m -> [32m2264729[m bytes
+ .../ChatGPT Image Jul 5, 2026, 10_10_12 AM.png     |  Bin [31m0[m -> [32m2313098[m bytes
+ .../ChatGPT Image Jul 5, 2026, 10_14_20 AM.png     |  Bin [31m0[m -> [32m2306960[m bytes
+ src/assets/IMG_20260705_014749.png                 |  Bin [31m0[m -> [32m1319074[m bytes
+ src/assets/IMG_20260705_014813 (1).png             |  Bin [31m0[m -> [32m1322178[m bytes
+ src/assets/IMG_20260705_102515.png                 |  Bin [31m0[m -> [32m1295360[m bytes
+ src/assets/IMG_20260705_102546.png                 |  Bin [31m0[m -> [32m1796096[m bytes
+ src/assets/Jul 5, 2026, 09_31_44 AM.png            |  Bin [31m0[m -> [32m2014152[m bytes
+ src/home.jsx                                       |  596 [32m+++++++[m
+ src/index.css                                      |   69 [32m+[m
+ src/main.jsx                                       |   10 [32m+[m
+ vite.config.js                                     |    7 [32m+[m
+ 31 files changed, 2940 insertions(+)

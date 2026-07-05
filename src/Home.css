@@ -1,0 +1,120 @@
+/* FULL BACKGROUND */
+.animated-bg {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  overflow: hidden;
+  background: linear-gradient(120deg, #fbfdfd, #ebedee);
+}
+
+/* moving gradient */
+.gradient {
+  position: absolute;
+  width: 300%;
+  height: 300%;
+  background: radial-gradient(circle at center,
+    rgba(239, 131, 198, 0.2),
+    transparent 70%),
+    radial-gradient(circle at bottom right,
+    rgba(144, 187, 200, 0.2),
+    transparent 60%),
+    radial-gradient(circle at top left,
+    rgba(239, 131, 230, 0.15),
+    transparent 60%);
+  animation: gradientMove 20s linear infinite;
+}
+
+@keyframes gradientMove {
+  0% { transform: translate(0,0) rotate(0deg); }
+  50% { transform: translate(-20%,-20%) rotate(180deg); }
+  100% { transform: translate(0,0) rotate(360deg); }
+}
+
+/* FLOATING ITEMS (FIXED - ONLY ONE VERSION) */
+.float-item {
+  position: absolute;
+  bottom: -50px;
+  font-size: 24px;
+  opacity: 0.8;
+  animation: floatUp linear infinite;
+  pointer-events: none;
+  text-shadow: 0 0 10px rgba(255,105,180,0.5);
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(0.6); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-110vh) scale(1.2); opacity: 0; }
+}
+
+/* CLICK HEARTS */
+.burst-heart {
+  position: fixed;
+  font-size: 24px;
+  animation: burst 1s ease-out forwards;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+@keyframes burst {
+  0% { transform: scale(0.5); opacity: 1; }
+  100% { transform: scale(2) translateY(-50px); opacity: 0; }
+}
+
+/* BIRTHDAY CARD */
+.birthday-card {
+  margin: 30px 0;
+  width: 100%;
+}
+
+/* TITLE */
+.birthday-title {
+  font-size: 48px;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 0 15px #ff8fab, 0 0 25px #4dd8ff;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ICONS */
+.birthday-icons {
+  font-size: 28px;
+  margin-top: 15px;
+  animation: floatIcons 4s linear infinite;
+}
+
+@keyframes floatIcons {
+  0% { transform: translateY(10px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(10px); }
+}
+
+/* IMAGE */
+.birthday-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+  .birthday-title {
+    font-size: 28px;
+  }
+
+  .birthday-card {
+    width: 100%;
+    min-width: unset; /* IMPORTANT FIX */
+  }
+
+  .float-item {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,69 @@
+.animated-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  
+}
+
+/* Soft pink dreamy background */
+.gradient {
+  position: absolute;
+  width: 400%;
+  height: 400%;
+  background: radial-gradient(circle at center,
+    rgba(255, 182, 193, 0.25) 0%,
+    transparent 70%),
+    radial-gradient(circle at bottom right,
+    rgba(255, 192, 203, 0.25) 0%,
+    transparent 60%),
+    radial-gradient(circle at top left,
+    rgba(255, 105, 180, 0.15) 0%,
+    transparent 60%);
+  animation: gradientMove 20s linear infinite;
+}
+
+@keyframes gradientMove {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(-20%, -20%) rotate(180deg); }
+  100% { transform: translate(0, 0) rotate(360deg); }
+}
+
+/* ❤️ Heart particles (replace old .particle) */
+.heart {
+  position: absolute;
+  bottom: -50px;
+  color: rgba(255, 20, 147, 0.6);
+  animation: floatUp linear infinite;
+  pointer-events: none;
+}
+
+/* Floating animation */
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-110vh) scale(1.2);
+    opacity: 0;
+  }
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.container {
+    min-width: 1200px !important;
+}
+
+.row {
+    flex-wrap: nowrap !important;
+}
